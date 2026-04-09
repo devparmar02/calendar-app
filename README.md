@@ -107,15 +107,4 @@ npm start
 - No dark mode (deferred to v2 per PRD)
 - Notes are stored in `localStorage` — clearing browser data removes them
 
----
 
-## Documents
-
-- [`PRD_Interactive_Calendar_Component.docx`](./PRD_Interactive_Calendar_Component.docx) — Product requirements
-- [`TRD_Interactive_Calendar_Component.docx`](./TRD_Interactive_Calendar_Component.docx) — Technical architecture
-
-These documents were written *before* coding to clarify the feature scope and design architecture decisions.
-
----
-
-*Built with ❤️ for the Internship Frontend Engineering Challenge*

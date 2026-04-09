@@ -98,13 +98,14 @@ export default function HeroPanel({ viewDate, onNextMonth, onPrevMonth }: HeroPa
       {/* Month name + nav */}
       <div style={{
         position: 'absolute', bottom: '14px', left: '14px', right: '14px',
-        display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between',
+        display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between',
+        gap: '10px', minWidth: 0,
       }}>
-        <div aria-live="polite">
+        <div aria-live="polite" style={{ flex: '1 1 auto', minWidth: 0 }}>
           <p style={{
-            margin: '0 0 2px',
-            fontSize: '0.7rem',
-            color: 'rgba(255,255,255,0.7)',
+            margin: '0 0 4px',
+            fontSize: '0.65rem',
+            color: 'rgba(255,255,255,0.75)',
             letterSpacing: '0.18em',
             textTransform: 'uppercase',
             fontFamily: 'var(--font-body)',
@@ -114,17 +115,20 @@ export default function HeroPanel({ viewDate, onNextMonth, onPrevMonth }: HeroPa
           <h2 style={{
             margin: 0,
             fontFamily: 'var(--font-display)',
-            fontSize: 'clamp(1.6rem, 4vw, 2.2rem)',
+            fontSize: 'clamp(1.5rem, 4vw, 2rem)',
             fontWeight: 700,
             color: '#ffffff',
             letterSpacing: '0.02em',
-            lineHeight: 1,
+            lineHeight: 1.05,
+            overflowWrap: 'break-word',
+            whiteSpace: 'normal',
+            wordBreak: 'break-word',
           }}>
             {format(viewDate, 'MMMM')}
           </h2>
         </div>
 
-        <div style={{ display: 'flex', gap: '8px' }}>
+        <div style={{ display: 'flex', gap: '8px', flexShrink: 0, alignItems: 'center' }}>
           <button
             onClick={onPrevMonth}
             aria-label="Previous month"

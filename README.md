@@ -6,7 +6,7 @@ A polished, fully responsive wall calendar built with **Next.js 16**, **TypeScri
 
 ## Live Demo
 
-> Deploy to Vercel (see below) and paste the URL here.
+> [Deploy to Vercel (see below) and paste the URL here.](https://calendar-app-khaki-five.vercel.app/)
 
 ---
 
